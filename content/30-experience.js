@@ -15,9 +15,9 @@ NM.add([
 
 { id:"adp22", kind:"sub", cat:"Experience", label:"Chatbot · ADP", parent:"exp",
   kicker:"Experience · 2022 – 2025", title:"Senior App Developer, Chatbot",
-  body:"Helped the team migrate 65 agents across HR domains from Watson to TypeScript, developing many of them. Audited RAG prompts for accuracy using BLEU and ROUGE scoring.",
-  more:"Started as a contractor, converted to full-time.\n\nThe migration moved 65 conversational agents off Watson and onto TypeScript flows, spanning benefits, payroll, time off, absence management, hiring, personal profile, and pay. Every one of them had accumulated edge cases that existed only in the old platform's behaviour, so the work was as much archaeology as engineering. I worked alongside the team's leaders through the process and developed many of the migrated agents.\n\nThe other half was RAG accuracy auditing — reading what the system actually returned, scoring it with BLEU and ROUGE, and tracing wrong answers back to their cause. Worth being precise about scope: I was the prompt engineer and accuracy auditor on that system, not the person who built the embedding or retrieval infrastructure.",
-  foot:"65 agents migrated · BLEU + ROUGE scoring",
+  body:"Helped the team migrate the conversational agents across HR domains from Watson to TypeScript, developing many of them. Audited RAG prompts for accuracy using BLEU and ROUGE scoring.",
+  more:"Started as a contractor, converted to full-time.\n\nThe migration moved the conversational agents off Watson and onto TypeScript flows, spanning benefits, payroll, time off, absence management, hiring, personal profile, and pay. Every one of them had accumulated edge cases that existed only in the old platform's behaviour, so the work was as much archaeology as engineering. I worked alongside the team's leaders through the process and developed many of the migrated agents.\n\nThe other half was RAG accuracy auditing — reading what the system actually returned, scoring it with BLEU and ROUGE, and tracing wrong answers back to their cause. Worth being precise about scope: I was the prompt engineer and accuracy auditor on that system, not the person who built the embedding or retrieval infrastructure.",
+  foot:"Watson → TypeScript migration · BLEU + ROUGE scoring",
   tags:["Watson","TypeScript","RAG audit"] },
 
 { id:"aetna", kind:"sub", cat:"Experience", label:"AI Modeler · Aetna", parent:"exp",
