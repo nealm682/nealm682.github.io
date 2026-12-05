@@ -150,10 +150,12 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
 <header class="top">
   <h1>Neal Meinke</h1>
   <p class="role">Senior Lead Application Developer — AI Agents &amp; Conversational AI</p>
-  <!-- No mailto here on purpose. This page is indexed, and a plain-text address
-       on an indexed page gets harvested. LinkedIn carries the contact route and
-       has its own spam controls. -->
+  <!-- No plain-text address here on purpose. This page is indexed, and a plain-text
+       address on an indexed page gets harvested. The email link is assembled by the
+       script at the bottom of the page, so the address never appears in the HTML.
+       Without JavaScript, the span stays empty and LinkedIn is the contact route. -->
   <div class="contact">
+    <span class="js-email"></span>
     <span><a href="https://www.linkedin.com/in/neal-meinke-40620150/">LinkedIn</a></span>
     <span><a href="https://github.com/nealm682">github.com/nealm682</a></span>
     <span>Remote — United States</span>
@@ -191,6 +193,8 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
     <li><b>Roughly doubled personal delivery capacity</b> through a spec-driven, wiki-grounded
       workflow with parallel agent sessions — an approach project managers began seeking him out
       to learn.</li>
+    <li><b>Used 81× less AI spend than the peer average</b> in a two-week sprint at ADP: $27.46 and
+      76.7M tokens, against an average of $2,234 and 5.37B tokens across eight peer developers.</li>
     <li><b>Secured an exclusive IBM license</b> for proprietary far-field video optics IP, extending
       facial recognition range in IBM Intelligent Video Analytics.</li>
     <li><b>Shipped an independent product through Google Workspace Marketplace review</b> —
@@ -209,9 +213,14 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
     <li>Designed the employee profile agent: permission resolution, intent disambiguation with
       clarification prompts, MCP tool retrieval, and an edit path — each loop iteration driven by
       the model rather than scripted.</li>
-    <li>Contributor to ADP's internal Claude Code adoption initiative — parallel agent sessions in
-      VS Code connected to Jira and Bitbucket for implementation, test authoring, ticket
-      documentation and CI troubleshooting.</li>
+    <li>Debugs customer-reported issues across ADP Assist's large event-driven platform, tracing
+      up to 30 pages of Splunk logs per user experience across multiple repositories and entry
+      points to root cause, including cases where the logs themselves mask the failure.</li>
+    <li>Designs, implements and unit-tests code fixes for those production issues.</li>
+    <li>Uses GitHub Copilot CLI for agentic development at ADP. Earlier contributed to ADP's
+      internal Claude Code adoption initiative — parallel agent sessions in VS Code connected to
+      Jira and Bitbucket for implementation, test authoring, ticket documentation and CI
+      troubleshooting.</li>
     <li>Built a persistent, self-updating engineering wiki plus a custom ingestion skill, giving
       agents compounding context across actively-developed brownfield codebases.</li>
     <li>Produces single-page, accessibility-aware HTML status reports for multi-stakeholder projects.</li>
@@ -297,15 +306,20 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
       entity extraction, ground truth creation, VUI design</dd>
 
   <dt>AI Agents</dt>
-  <dd>AWS Strands, LangGraph, Model Context Protocol (MCP), looping LLM architectures, tool calling,
+  <dd>AWS Strands, LangGraph, Model Context Protocol (MCP), Agent2Agent (A2A) protocol, looping LLM architectures, tool calling,
       structured output enforcement, permission gating</dd>
 
   <dt>Prompt &amp; RAG</dt>
-  <dd>Prompt engineering, RAG accuracy auditing, BLEU and ROUGE evaluation, context engineering</dd>
+  <dd>Prompt engineering, RAG accuracy auditing, BLEU and ROUGE evaluation, embeddings and
+      pgvector retrieval, AI cost budgets and safeguards, context engineering</dd>
 
   <dt>AI-assisted delivery</dt>
-  <dd>Claude Code, spec-driven development, persistent LLM knowledge bases, custom skills and hooks,
+  <dd>Claude Code, GitHub Copilot CLI, spec-driven development, persistent LLM knowledge bases, custom skills and hooks,
       parallel agent orchestration</dd>
+
+  <dt>Debugging &amp; production support</dt>
+  <dd>Root-cause analysis in event-driven systems, Splunk log tracing across services and
+      repositories, unit-tested fixes, on-call production support</dd>
 
   <dt>Languages</dt>
   <dd>TypeScript, Node.js, Python, JavaScript</dd>
@@ -314,7 +328,8 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
   <dd>React, Stencil (micro-frontend), Dart/Flutter, HTML/CSS, Canvas</dd>
 
   <dt>Platforms &amp; data</dt>
-  <dd>AWS, Databricks, MongoDB, Google Workspace add-ons, Git/Bitbucket, CI/CD, Jira, Splunk</dd>
+  <dd>AWS, Databricks, Supabase (Postgres, pgvector), Cloudflare, Stripe, MongoDB, Google Workspace
+      add-ons, Git/Bitbucket, CI/CD, Jira, Splunk</dd>
 
   <dt>Business</dt>
   <dd>Stakeholder communication, technical leadership, requirements definition, UX design,
@@ -324,6 +339,12 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
 <h2>Selected Projects</h2>
 <div class="job">
   <ul>
+    <li><b>GovCon Tracker</b> — AI platform, built and run solo, that helps small businesses find
+      and bid on U.S. federal contracts; paid plans launching. Python jobs for SAM.gov ingestion
+      and embeddings, pgvector semantic search, AI bid evaluation grounded in each customer's
+      knowledge base, and per-company AI budgets and cost safeguards. React/TypeScript, Supabase
+      (Postgres, row-level security), Cloudflare, OpenAI, Stripe; spec-driven, 64 feature specs
+      since Aug 2026. <a href="https://getgovcontracker.com/">getgovcontracker.com</a></li>
     <li><b>Premium Tracker</b> — Google Workspace Marketplace add-on for options traders. Taken
       through full marketplace approval.
       <a href="https://workspace.google.com/marketplace/app/premium_tracker/87170287711">Marketplace listing</a></li>
@@ -345,9 +366,22 @@ footer{margin-top:52px; padding-top:20px; border-top:1px solid var(--rule);
 <footer>
   <p>
     Also available as an <a href="../">interactive career map</a>.
-    Contact via <a href="https://www.linkedin.com/in/neal-meinke-40620150/">LinkedIn</a>
+    Contact via <span class="js-email"></span><span class="js-email-or"></span><a href="https://www.linkedin.com/in/neal-meinke-40620150/">LinkedIn</a>
   </p>
 </footer>
+<script>
+  // Builds the email link at runtime so the address is never in the page source (see header comment).
+  (function () {
+    var addr = ['nealm682', 'gmail.com'].join('@');
+    document.querySelectorAll('.js-email').forEach(function (el) {
+      var a = document.createElement('a');
+      a.href = 'mailto:' + addr;
+      a.textContent = addr;
+      el.appendChild(a);
+    });
+    document.querySelectorAll('.js-email-or').forEach(function (el) { el.textContent = ' or '; });
+  })();
+</script>
 
 </div>
 </body>
