@@ -15,7 +15,7 @@ NM.add([
 
 { id:"agents", kind:"sub", cat:"Skills", label:"AI Agents", parent:"skl",
   kicker:"Skills · Advanced", title:"Agent architecture",
-  body:"Looping LLM architectures with tool calls, structured output enforcement, and permission gating.",
+  body:"LLM agents with tool calls, structured output enforcement, and permission gating.",
   more:"An agent is a loop, not a prompt. Resolve intent, check what the user is permitted to do, choose a tool, call it, look at what came back, decide whether you're done.\n\nMost of the engineering is in the parts that aren't the model: what happens when a tool call fails, how you stop a loop that isn't converging, how you enforce structured output so downstream code can rely on it, and how you keep the agent from confidently taking an action it shouldn't.\n\nMCP is the piece that makes this practical in a real company — it's how an agent reaches systems of record instead of a frozen snapshot of them.\n\n<strong>A2A is the other half.</strong> MCP connects an agent to tools; the Agent2Agent (A2A) protocol connects an agent to other agents and systems. I've built an A2A server at work, designed with an architect: an agent hands the conversation to an orchestrator, which passes it to my server to complete the handoff. The agent doesn't call the destination system's API directly. It hands off through the protocol, which keeps each side replaceable. I had built the earlier version of the same service without A2A, so I've seen the handoff both ways.",
   foot:"MCP · A2A · LangGraph · AWS Strands · structured output",
   tags:["MCP","A2A","Strands"] },
