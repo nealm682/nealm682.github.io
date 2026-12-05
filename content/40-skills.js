@@ -29,7 +29,7 @@ NM.add([
 
 { id:"cc", kind:"sub", cat:"Skills", label:"AI-Accelerated Delivery", parent:"skl",
   kicker:"Skills · Advanced", title:"AI-accelerated delivery",
-  body:"Agentic coding with parallel agents (Claude Code on my own projects, GitHub Copilot CLI at work), roughly 2× throughput, and 81× less AI spend than the peer average in a recent sprint.",
+  body:"Agentic coding with parallel agents (Claude Code on my own projects, GitHub Copilot CLI at work), roughly 2× throughput, and 81× less AI spend than the peer average over four weeks.",
   more:"Spec-driven development plus the LLM wiki pattern applied to live codebases, with parallel agents doing research, implementation, and verification as separate passes.\n\nThe throughput number is real but it's the least interesting part. What actually changed is the kind of work I take on: brownfield integration into unfamiliar, actively-developed components used to be a multi-week onboarding cost, and now it's a mapping exercise I do collaboratively with agents in an afternoon.\n\nThe failure mode to avoid is treating the agent as an oracle. Everything it concludes about a repo gets verified by an independent pass before I act on it.",
   foot:"Spec-driven · parallel agents · brownfield onboarding",
   tags:["Claude Code","Copilot CLI","Parallel agents"] },
